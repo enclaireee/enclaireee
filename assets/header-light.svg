@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="224" viewBox="0 0 900 224" fill="none">
+  <defs>
+    <clipPath id="card-clip-light">
+      <rect x="1" y="1" width="898" height="222" rx="11.5"/>
+    </clipPath>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="900" y2="224" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fafbfc"/>
+      <stop offset="100%" stop-color="#f3f6fa"/>
+    </linearGradient>
+    <linearGradient id="fade-left-light" x1="460" y1="0" x2="620" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fafbfc" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#fafbfc" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="area-light" x1="0" y1="77.1" x2="0" y2="174" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0.0"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="899" height="223" rx="12" fill="url(#bg-light)" stroke="#d0d7de"/>
+
+  <g clip-path="url(#card-clip-light)">
+    <line x1="40" y1="0" x2="40" y2="224" stroke="#e6ecf2" stroke-width="1" opacity="0.28"/><line x1="80" y1="0" x2="80" y2="224" stroke="#e6ecf2" stroke-width="1" opacity="0.28"/><line x1="120" y1="0" x2="120" y2="224" stroke="#e6ecf2" stroke-width="1" opacity="0.28"/><line x1="160" y1="0" x2="160" y2="224" stroke="#e6ecf2" stroke-width="1" opacity="0.28"/><line x1="200" y1="0" x2="200" y2="224" stroke="#e6ecf2" stroke-width="1" opacity="0.28"/><line x1="240" y1="0" x2="240" y2="224" stroke="#e6ecf2" stroke-width="1" opacity="0.28"/><line x1="280" y1="0" x2="280" y2="224" stroke="#e6ecf2" stroke-width="1" opacity="0.28"/><line x1="320" y1="0" x2="320" y2="224" stroke="#e6ecf2" stroke-width="1" opacity="0.28"/><line x1="360" y1="0" x2="360" y2="224" stroke="#e6ecf2" stroke-width="1" opacity="0.28"/><line x1="400" y1="0" x2="400" y2="224" stroke="#e6ecf2" stroke-width="1" opacity="0.28"/><line x1="440" y1="0" x2="440" y2="224" stroke="#e6ecf2" stroke-width="1" opacity="0.28"/><line x1="480" y1="0" x2="480" y2="224" stroke="#e6ecf2" stroke-width="1" opacity="0.68"/><line x1="520" y1="0" x2="520" y2="224" stroke="#e6ecf2" stroke-width="1" opacity="0.68"/><line x1="560" y1="0" x2="560" y2="224" stroke="#e6ecf2" stroke-width="1" opacity="0.68"/><line x1="600" y1="0" x2="600" y2="224" stroke="#e6ecf2" stroke-width="1" opacity="0.68"/><line x1="640" y1="0" x2="640" y2="224" stroke="#e6ecf2" stroke-width="1" opacity="0.68"/><line x1="680" y1="0" x2="680" y2="224" stroke="#e6ecf2" stroke-width="1" opacity="0.68"/><line x1="720" y1="0" x2="720" y2="224" stroke="#e6ecf2" stroke-width="1" opacity="0.68"/><line x1="760" y1="0" x2="760" y2="224" stroke="#e6ecf2" stroke-width="1" opacity="0.68"/><line x1="800" y1="0" x2="800" y2="224" stroke="#e6ecf2" stroke-width="1" opacity="0.68"/><line x1="840" y1="0" x2="840" y2="224" stroke="#e6ecf2" stroke-width="1" opacity="0.68"/><line x1="880" y1="0" x2="880" y2="224" stroke="#e6ecf2" stroke-width="1" opacity="0.68"/><line x1="0" y1="32" x2="900" y2="32" stroke="#e6ecf2" stroke-width="1" opacity="0.58"/><line x1="0" y1="64" x2="900" y2="64" stroke="#e6ecf2" stroke-width="1" opacity="0.58"/><line x1="0" y1="96" x2="900" y2="96" stroke="#e6ecf2" stroke-width="1" opacity="0.58"/><line x1="0" y1="128" x2="900" y2="128" stroke="#e6ecf2" stroke-width="1" opacity="0.58"/><line x1="0" y1="160" x2="900" y2="160" stroke="#e6ecf2" stroke-width="1" opacity="0.58"/><line x1="0" y1="192" x2="900" y2="192" stroke="#e6ecf2" stroke-width="1" opacity="0.58"/>
+    <rect x="0" y="0" width="520" height="224" fill="#fafbfc" opacity="0.55"/>
+    <rect x="460" y="0" width="160" height="224" fill="url(#fade-left-light)"/>
+
+    <!-- Top-right architectural sheet label (cleanly separated from curve) -->
+    <text x="854" y="38" text-anchor="end" class="mono" font-size="9.5" fill="#6e7781" letter-spacing="0.1em">SHEET 01 / PROFILE</text>
+
+    <!-- Axes -->
+    <line x1="518" y1="174" x2="854" y2="174" stroke="#afb8c1" stroke-width="1" opacity="0.6"/>
+    <line x1="518" y1="178" x2="518" y2="60" stroke="#afb8c1" stroke-width="1" opacity="0.6"/>
+    <!-- Setpoint -->
+    <line x1="518" y1="98" x2="854" y2="98" stroke="#0969da" stroke-width="1" stroke-dasharray="4 4" opacity="0.55"/>
+    <text x="854" y="89" text-anchor="end" class="mono" font-size="9.5" fill="#6e7781" letter-spacing="0.06em">SETPOINT r(t) = 1.0</text>
+    <!-- Critically damped ghost curve -->
+    <path d="M 518.00 174.00 L 520.10 173.81 L 522.20 173.26 L 524.30 172.40 L 526.40 171.25 L 528.50 169.85 L 530.60 168.24 L 532.70 166.43 L 534.80 164.47 L 536.90 162.37 L 539.00 160.16 L 541.10 157.86 L 543.20 155.49 L 545.30 153.08 L 547.40 150.62 L 549.50 148.15 L 551.60 145.68 L 553.70 143.21 L 555.80 140.76 L 557.90 138.35 L 560.00 135.97 L 562.10 133.64 L 564.20 131.36 L 566.30 129.15 L 568.40 126.99 L 570.50 124.91 L 572.60 122.90 L 574.70 120.96 L 576.80 119.11 L 578.90 117.33 L 581.00 115.63 L 583.10 114.01 L 585.20 112.47 L 587.30 111.01 L 589.40 109.64 L 591.50 108.34 L 593.60 107.11 L 595.70 105.97 L 597.80 104.89 L 599.90 103.89 L 602.00 102.96 L 604.10 102.10 L 606.20 101.30 L 608.30 100.56 L 610.40 99.89 L 612.50 99.27 L 614.60 98.70 L 616.70 98.19 L 618.80 97.73 L 620.90 97.31 L 623.00 96.94 L 625.10 96.61 L 627.20 96.32 L 629.30 96.07 L 631.40 95.85 L 633.50 95.67 L 635.60 95.51 L 637.70 95.38 L 639.80 95.28 L 641.90 95.20 L 644.00 95.14 L 646.10 95.10 L 648.20 95.08 L 650.30 95.08 L 652.40 95.09 L 654.50 95.12 L 656.60 95.15 L 658.70 95.20 L 660.80 95.26 L 662.90 95.32 L 665.00 95.39 L 667.10 95.47 L 669.20 95.55 L 671.30 95.64 L 673.40 95.73 L 675.50 95.82 L 677.60 95.91 L 679.70 96.01 L 681.80 96.10 L 683.90 96.20 L 686.00 96.29 L 688.10 96.38 L 690.20 96.48 L 692.30 96.57 L 694.40 96.66 L 696.50 96.74 L 698.60 96.83 L 700.70 96.91 L 702.80 96.99 L 704.90 97.07 L 707.00 97.14 L 709.10 97.21 L 711.20 97.28 L 713.30 97.34 L 715.40 97.40 L 717.50 97.46 L 719.60 97.52 L 721.70 97.57 L 723.80 97.62 L 725.90 97.66 L 728.00 97.71 L 730.10 97.75 L 732.20 97.78 L 734.30 97.82 L 736.40 97.85 L 738.50 97.88 L 740.60 97.91 L 742.70 97.93 L 744.80 97.96 L 746.90 97.98 L 749.00 98.00 L 751.10 98.02 L 753.20 98.03 L 755.30 98.04 L 757.40 98.06 L 759.50 98.07 L 761.60 98.08 L 763.70 98.08 L 765.80 98.09 L 767.90 98.10 L 770.00 98.10 L 772.10 98.11 L 774.20 98.11 L 776.30 98.11 L 778.40 98.11 L 780.50 98.11 L 782.60 98.11 L 784.70 98.11 L 786.80 98.11 L 788.90 98.11 L 791.00 98.11 L 793.10 98.10 L 795.20 98.10 L 797.30 98.10 L 799.40 98.10 L 801.50 98.09 L 803.60 98.09 L 805.70 98.09 L 807.80 98.08 L 809.90 98.08 L 812.00 98.08 L 814.10 98.07 L 816.20 98.07 L 818.30 98.06 L 820.40 98.06 L 822.50 98.06 L 824.60 98.05 L 826.70 98.05 L 828.80 98.05 L 830.90 98.04 L 833.00 98.04 L 835.10 98.04 L 837.20 98.04 L 839.30 98.03 L 841.40 98.03 L 843.50 98.03 L 845.60 98.02 L 847.70 98.02 L 849.80 98.02 L 851.90 98.02 L 854.00 98.02" stroke="#afb8c1" stroke-width="1.25" stroke-dasharray="3 3" fill="none" opacity="0.65"/>
+    <!-- Underdamped curve + fill -->
+    <path d="M 518.00 174.00 L 520.10 173.78 L 522.20 173.13 L 524.30 172.09 L 526.40 170.69 L 528.50 168.94 L 530.60 166.89 L 532.70 164.55 L 534.80 161.97 L 536.90 159.16 L 539.00 156.16 L 541.10 153.00 L 543.20 149.70 L 545.30 146.29 L 547.40 142.79 L 549.50 139.24 L 551.60 135.65 L 553.70 132.05 L 555.80 128.46 L 557.90 124.89 L 560.00 121.38 L 562.10 117.93 L 564.20 114.56 L 566.30 111.28 L 568.40 108.12 L 570.50 105.08 L 572.60 102.17 L 574.70 99.40 L 576.80 96.78 L 578.90 94.32 L 581.00 92.02 L 583.10 89.88 L 585.20 87.91 L 587.30 86.11 L 589.40 84.48 L 591.50 83.03 L 593.60 81.74 L 595.70 80.62 L 597.80 79.66 L 599.90 78.86 L 602.00 78.22 L 604.10 77.73 L 606.20 77.38 L 608.30 77.17 L 610.40 77.09 L 612.50 77.14 L 614.60 77.31 L 616.70 77.58 L 618.80 77.96 L 620.90 78.43 L 623.00 78.98 L 625.10 79.62 L 627.20 80.32 L 629.30 81.09 L 631.40 81.91 L 633.50 82.77 L 635.60 83.68 L 637.70 84.61 L 639.80 85.57 L 641.90 86.55 L 644.00 87.53 L 646.10 88.53 L 648.20 89.51 L 650.30 90.50 L 652.40 91.46 L 654.50 92.42 L 656.60 93.35 L 658.70 94.25 L 660.80 95.12 L 662.90 95.96 L 665.00 96.77 L 667.10 97.53 L 669.20 98.26 L 671.30 98.94 L 673.40 99.58 L 675.50 100.17 L 677.60 100.72 L 679.70 101.22 L 681.80 101.67 L 683.90 102.08 L 686.00 102.44 L 688.10 102.75 L 690.20 103.02 L 692.30 103.24 L 694.40 103.42 L 696.50 103.56 L 698.60 103.66 L 700.70 103.73 L 702.80 103.75 L 704.90 103.74 L 707.00 103.70 L 709.10 103.63 L 711.20 103.53 L 713.30 103.40 L 715.40 103.25 L 717.50 103.08 L 719.60 102.88 L 721.70 102.68 L 723.80 102.45 L 725.90 102.22 L 728.00 101.97 L 730.10 101.71 L 732.20 101.45 L 734.30 101.18 L 736.40 100.91 L 738.50 100.64 L 740.60 100.36 L 742.70 100.09 L 744.80 99.83 L 746.90 99.56 L 749.00 99.31 L 751.10 99.06 L 753.20 98.82 L 755.30 98.58 L 757.40 98.36 L 759.50 98.15 L 761.60 97.95 L 763.70 97.76 L 765.80 97.58 L 767.90 97.42 L 770.00 97.27 L 772.10 97.13 L 774.20 97.00 L 776.30 96.89 L 778.40 96.79 L 780.50 96.70 L 782.60 96.63 L 784.70 96.56 L 786.80 96.51 L 788.90 96.47 L 791.00 96.44 L 793.10 96.43 L 795.20 96.42 L 797.30 96.42 L 799.40 96.43 L 801.50 96.45 L 803.60 96.48 L 805.70 96.51 L 807.80 96.55 L 809.90 96.60 L 812.00 96.65 L 814.10 96.71 L 816.20 96.77 L 818.30 96.83 L 820.40 96.90 L 822.50 96.97 L 824.60 97.04 L 826.70 97.12 L 828.80 97.19 L 830.90 97.27 L 833.00 97.34 L 835.10 97.42 L 837.20 97.49 L 839.30 97.56 L 841.40 97.63 L 843.50 97.70 L 845.60 97.77 L 847.70 97.83 L 849.80 97.89 L 851.90 97.95 L 854.00 98.01 L 854.00 174.00 L 518.00 174.00 Z" fill="url(#area-light)"/>
+    <path d="M 518.00 174.00 L 520.10 173.78 L 522.20 173.13 L 524.30 172.09 L 526.40 170.69 L 528.50 168.94 L 530.60 166.89 L 532.70 164.55 L 534.80 161.97 L 536.90 159.16 L 539.00 156.16 L 541.10 153.00 L 543.20 149.70 L 545.30 146.29 L 547.40 142.79 L 549.50 139.24 L 551.60 135.65 L 553.70 132.05 L 555.80 128.46 L 557.90 124.89 L 560.00 121.38 L 562.10 117.93 L 564.20 114.56 L 566.30 111.28 L 568.40 108.12 L 570.50 105.08 L 572.60 102.17 L 574.70 99.40 L 576.80 96.78 L 578.90 94.32 L 581.00 92.02 L 583.10 89.88 L 585.20 87.91 L 587.30 86.11 L 589.40 84.48 L 591.50 83.03 L 593.60 81.74 L 595.70 80.62 L 597.80 79.66 L 599.90 78.86 L 602.00 78.22 L 604.10 77.73 L 606.20 77.38 L 608.30 77.17 L 610.40 77.09 L 612.50 77.14 L 614.60 77.31 L 616.70 77.58 L 618.80 77.96 L 620.90 78.43 L 623.00 78.98 L 625.10 79.62 L 627.20 80.32 L 629.30 81.09 L 631.40 81.91 L 633.50 82.77 L 635.60 83.68 L 637.70 84.61 L 639.80 85.57 L 641.90 86.55 L 644.00 87.53 L 646.10 88.53 L 648.20 89.51 L 650.30 90.50 L 652.40 91.46 L 654.50 92.42 L 656.60 93.35 L 658.70 94.25 L 660.80 95.12 L 662.90 95.96 L 665.00 96.77 L 667.10 97.53 L 669.20 98.26 L 671.30 98.94 L 673.40 99.58 L 675.50 100.17 L 677.60 100.72 L 679.70 101.22 L 681.80 101.67 L 683.90 102.08 L 686.00 102.44 L 688.10 102.75 L 690.20 103.02 L 692.30 103.24 L 694.40 103.42 L 696.50 103.56 L 698.60 103.66 L 700.70 103.73 L 702.80 103.75 L 704.90 103.74 L 707.00 103.70 L 709.10 103.63 L 711.20 103.53 L 713.30 103.40 L 715.40 103.25 L 717.50 103.08 L 719.60 102.88 L 721.70 102.68 L 723.80 102.45 L 725.90 102.22 L 728.00 101.97 L 730.10 101.71 L 732.20 101.45 L 734.30 101.18 L 736.40 100.91 L 738.50 100.64 L 740.60 100.36 L 742.70 100.09 L 744.80 99.83 L 746.90 99.56 L 749.00 99.31 L 751.10 99.06 L 753.20 98.82 L 755.30 98.58 L 757.40 98.36 L 759.50 98.15 L 761.60 97.95 L 763.70 97.76 L 765.80 97.58 L 767.90 97.42 L 770.00 97.27 L 772.10 97.13 L 774.20 97.00 L 776.30 96.89 L 778.40 96.79 L 780.50 96.70 L 782.60 96.63 L 784.70 96.56 L 786.80 96.51 L 788.90 96.47 L 791.00 96.44 L 793.10 96.43 L 795.20 96.42 L 797.30 96.42 L 799.40 96.43 L 801.50 96.45 L 803.60 96.48 L 805.70 96.51 L 807.80 96.55 L 809.90 96.60 L 812.00 96.65 L 814.10 96.71 L 816.20 96.77 L 818.30 96.83 L 820.40 96.90 L 822.50 96.97 L 824.60 97.04 L 826.70 97.12 L 828.80 97.19 L 830.90 97.27 L 833.00 97.34 L 835.10 97.42 L 837.20 97.49 L 839.30 97.56 L 841.40 97.63 L 843.50 97.70 L 845.60 97.77 L 847.70 97.83 L 849.80 97.89 L 851.90 97.95 L 854.00 98.01" stroke="#0969da" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Overshoot marker -->
+    <line x1="610.4" y1="77.1" x2="610.4" y2="98" stroke="#0969da" stroke-width="1" opacity="0.45"/>
+    <circle cx="610.4" cy="77.1" r="3.5" fill="#fafbfc" stroke="#0969da" stroke-width="1.75"/>
+    <circle cx="854.0" cy="98.0" r="3" fill="#0969da"/>
+    <text x="610.4" y="66.1" text-anchor="middle" class="mono" font-size="9.5" fill="#0969da" letter-spacing="0.04em">y(t) · ζ=0.38</text>
+    <text x="518" y="190" class="mono" font-size="9" fill="#6e7781">0</text>
+    <text x="854" y="190" text-anchor="end" class="mono" font-size="9" fill="#6e7781">t (s)</text>
+  </g>
+
+  <path d="M 13 18 L 23 18 M 18 13 L 18 23" stroke="#afb8c1" stroke-width="1"/><path d="M 877 18 L 887 18 M 882 13 L 882 23" stroke="#afb8c1" stroke-width="1"/><path d="M 13 206 L 23 206 M 18 201 L 18 211" stroke="#afb8c1" stroke-width="1"/><path d="M 877 206 L 887 206 M 882 201 L 882 211" stroke="#afb8c1" stroke-width="1"/>
+
+  <circle cx="48" cy="54" r="3.5" fill="#1a7f37"/>
+  <text x="60" y="57.5" class="mono" font-size="10.5" fill="#57606a" letter-spacing="0.12em">ENCLAIREEE · DEPOK, ID</text>
+
+  <text x="44" y="106" class="sans" font-size="34" font-weight="700" fill="#1f2328" letter-spacing="-0.025em">Muhammad Fatih Zamzami</text>
+  <text x="44" y="135" class="sans" font-size="14.5" font-weight="400" fill="#57606a">Electrical Engineering undergraduate at Universitas Indonesia</text>
+
+  <g transform="translate(44, 158)">
+    <rect x="0" y="0" width="122" height="24" rx="5" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="61" y="15.5" text-anchor="middle" class="mono" font-size="10" fill="#57606a">Control Systems</text>
+
+    <rect x="130" y="0" width="104" height="24" rx="5" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="182" y="15.5" text-anchor="middle" class="mono" font-size="10" fill="#57606a">OT &amp; SCADA</text>
+
+    <rect x="242" y="0" width="110" height="24" rx="5" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="297" y="15.5" text-anchor="middle" class="mono" font-size="10" fill="#57606a">Full-Stack Web</text>
+
+    <rect x="360" y="0" width="104" height="24" rx="5" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="412" y="15.5" text-anchor="middle" class="mono" font-size="10" fill="#57606a">macOS / Swift</text>
+  </g>
+</svg>
