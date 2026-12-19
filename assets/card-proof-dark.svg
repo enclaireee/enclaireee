@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="442" height="156" viewBox="0 0 442 156" fill="none">
+  <defs>
+    <clipPath id="card-proof-dark">
+      <rect x="0.5" y="0.5" width="441" height="147" rx="12"/>
+    </clipPath>
+    <linearGradient id="cbg-proof-dark" x1="0" y1="0" x2="442" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f141c"/>
+      <stop offset="100%" stop-color="#161c26"/>
+    </linearGradient>
+    <filter id="cgrain-proof-dark" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="2" seed="11" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.028"/>
+      </feComponentTransfer>
+    </filter>
+    <style>
+      .display { font-family: Baskerville, "Iowan Old Style", "Palatino Linotype", Georgia, serif; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace; }
+</style>
+  </defs>
+
+  <g clip-path="url(#card-proof-dark)">
+    <rect width="442" height="148" fill="url(#cbg-proof-dark)"/>
+    
+      <g opacity="0.08" stroke="#c8d2e0" stroke-width="1">
+        <rect x="348" y="70" width="52" height="66" rx="4"/>
+        <rect x="360" y="78" width="52" height="66" rx="4"/>
+        <line x1="370" y1="94" x2="402" y2="94"/>
+        <line x1="370" y1="104" x2="398" y2="104"/>
+        <line x1="370" y1="114" x2="392" y2="114"/>
+      </g>
+      <line x1="370" y1="87" x2="386" y2="87" stroke="#d4b48c" stroke-width="1.5" opacity="0.18" stroke-linecap="round"/>
+
+    <rect width="442" height="148" filter="url(#cgrain-proof-dark)"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="441" height="147" rx="12" stroke="#262e3b" stroke-width="1"/>
+
+  <!-- Title + domain pill + arrow -->
+  <text x="26" y="38" class="display" font-size="21" font-weight="400" fill="#f3eee6" letter-spacing="-0.01em">Proof</text>
+
+  <rect x="288" y="20" width="110" height="21" rx="6" fill="#1a212d" stroke="#2d3748" stroke-width="0.9"/>
+  <text x="343.0" y="34" text-anchor="middle" class="sans" font-size="10.2" font-weight="500" fill="#b8b1a6" letter-spacing="0.02em">macOS · Studio</text>
+
+  <path d="M 411 27.5 L 417 27.5 L 417 33.5 M 416.7 27.8 L 410 34.5" stroke="#8c857c" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Subtle sand-gold rule -->
+  <line x1="26" y1="51" x2="50" y2="51" stroke="#d4b48c" stroke-width="1.35" stroke-linecap="round"/>
+
+  <!-- Description -->
+  <text x="26" y="74" class="sans" font-size="12.5" font-weight="400" fill="#b6afa4">Native, offline-first macOS studio for LaTeX,</text>
+  <text x="26" y="92.5" class="sans" font-size="12.5" font-weight="400" fill="#b6afa4">Mermaid diagrams, and Markdown with SyncTeX.</text>
+
+  <!-- Footer divider + language metadata -->
+  <line x1="26" y1="112" x2="416" y2="112" stroke="#232b38" stroke-width="0.9"/>
+  <circle cx="30" cy="128" r="3.4" fill="#d49a76"/>
+  <text x="41" y="131.5" class="sans" font-size="11.2" font-weight="500" fill="#8c857c" letter-spacing="0.015em">Swift  ·  PDFKit  ·  LaTeX</text>
+</svg>

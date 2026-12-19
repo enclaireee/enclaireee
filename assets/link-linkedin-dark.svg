@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="202" height="32" viewBox="0 0 202 32" fill="none">
+  <defs>
+    <linearGradient id="pill-linkedin-dark" x1="0" y1="0" x2="202" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f141c"/>
+      <stop offset="100%" stop-color="#161c26"/>
+    </linearGradient>
+    <style>
+      .display { font-family: Baskerville, "Iowan Old Style", "Palatino Linotype", Georgia, serif; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace; }
+</style>
+  </defs>
+  <rect x="0.5" y="0.5" width="201" height="31" rx="8" fill="url(#pill-linkedin-dark)" stroke="#262e3b" stroke-width="1"/>
+  <rect x="13.5" y="10.5" width="11" height="11" rx="2.2" stroke="#d4b48c" stroke-width="1.2"/><circle cx="16.5" cy="13.6" r="0.85" fill="#d4b48c"/><line x1="16.5" y1="15.6" x2="16.5" y2="19.1" stroke="#d4b48c" stroke-width="1.25" stroke-linecap="round"/><path d="M 19 19.1 L 19 16.5 C 19 15.6 21.5 15.6 21.5 16.7 L 21.5 19.1" stroke="#d4b48c" stroke-width="1.25" stroke-linecap="round"/>
+  <text x="34" y="20" class="sans" font-size="11.5" font-weight="500" fill="#8c857c">LinkedIn</text>
+  <circle cx="88.5" cy="16" r="1.4" fill="#d4b48c"/>
+  <text x="97.5" y="20" class="sans" font-size="11.5" font-weight="500" fill="#f3eee6">fatihzamzami</text>
+  <path d="M 185 13 L 190 13 L 190 18 M 189.8 13.2 L 184.5 18.5" stroke="#8c857c" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

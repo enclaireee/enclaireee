@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="174" viewBox="0 0 900 174" fill="none">
+  <defs>
+    <clipPath id="stack-clip-light">
+      <rect x="0.5" y="0.5" width="899" height="173" rx="12"/>
+    </clipPath>
+    <linearGradient id="stack-bg-light" x1="0" y1="0" x2="900" y2="174" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#faf8f4"/>
+      <stop offset="100%" stop-color="#f0ebe2"/>
+    </linearGradient>
+    <filter id="stack-grain-light" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="2" seed="23" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.020"/>
+      </feComponentTransfer>
+    </filter>
+    <style>
+      .display { font-family: Baskerville, "Iowan Old Style", "Palatino Linotype", Georgia, serif; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace; }
+</style>
+  </defs>
+
+  <g clip-path="url(#stack-clip-light)">
+    <rect width="900" height="174" fill="url(#stack-bg-light)"/>
+    <rect width="900" height="174" filter="url(#stack-grain-light)"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="173" rx="12" stroke="#dfd7ca" stroke-width="1"/>
+  <text x="46.0" y="42" class="display" font-size="16" font-weight="400" fill="#1c1916">Languages</text><line x1="46.0" y1="53" x2="72.0" y2="53" stroke="#b8845c" stroke-width="1.35" stroke-linecap="round"/><circle cx="49.5" cy="74.5" r="2.6" fill="#4f667a"/><text x="59.0" y="78" class="sans" font-size="12.2" font-weight="400" fill="#524a41">TypeScript</text><circle cx="49.5" cy="97.5" r="2.6" fill="#5b735d"/><text x="59.0" y="101" class="sans" font-size="12.2" font-weight="400" fill="#524a41">Python</text><circle cx="49.5" cy="120.5" r="2.6" fill="#c07f5b"/><text x="59.0" y="124" class="sans" font-size="12.2" font-weight="400" fill="#524a41">Swift</text><circle cx="49.5" cy="143.5" r="2.6" fill="#8c6d73"/><text x="59.0" y="147" class="sans" font-size="12.2" font-weight="400" fill="#524a41">C++</text><line x1="228.0" y1="28" x2="228.0" y2="148" stroke="#e3dcd0" stroke-width="1"/><text x="248.0" y="42" class="display" font-size="16" font-weight="400" fill="#1c1916">Web &amp; Product</text><line x1="248.0" y1="53" x2="274.0" y2="53" stroke="#b8845c" stroke-width="1.35" stroke-linecap="round"/><circle cx="251.5" cy="74.5" r="2.6" fill="#4f667a"/><text x="261.0" y="78" class="sans" font-size="12.2" font-weight="400" fill="#524a41">Next.js</text><circle cx="251.5" cy="97.5" r="2.6" fill="#4f667a"/><text x="261.0" y="101" class="sans" font-size="12.2" font-weight="400" fill="#524a41">React</text><circle cx="251.5" cy="120.5" r="2.6" fill="#667380"/><text x="261.0" y="124" class="sans" font-size="12.2" font-weight="400" fill="#524a41">Tailwind CSS</text><circle cx="251.5" cy="143.5" r="2.6" fill="#5b735d"/><text x="261.0" y="147" class="sans" font-size="12.2" font-weight="400" fill="#524a41">Node.js</text><line x1="430.0" y1="28" x2="430.0" y2="148" stroke="#e3dcd0" stroke-width="1"/><text x="450.0" y="42" class="display" font-size="16" font-weight="400" fill="#1c1916">Control &amp; OT</text><line x1="450.0" y1="53" x2="476.0" y2="53" stroke="#b8845c" stroke-width="1.35" stroke-linecap="round"/><circle cx="453.5" cy="74.5" r="2.6" fill="#8c6d73"/><text x="463.0" y="78" class="sans" font-size="12.2" font-weight="400" fill="#524a41">ESP32 &amp; Arduino</text><circle cx="453.5" cy="97.5" r="2.6" fill="#5b735d"/><text x="463.0" y="101" class="sans" font-size="12.2" font-weight="400" fill="#524a41">PID &amp; Vision</text><circle cx="453.5" cy="120.5" r="2.6" fill="#c07f5b"/><text x="463.0" y="124" class="sans" font-size="12.2" font-weight="400" fill="#524a41">Zabbix</text><circle cx="453.5" cy="143.5" r="2.6" fill="#7c756c"/><text x="463.0" y="147" class="sans" font-size="12.2" font-weight="400" fill="#524a41">Wonderware</text><line x1="632.0" y1="28" x2="632.0" y2="148" stroke="#e3dcd0" stroke-width="1"/><text x="652.0" y="42" class="display" font-size="16" font-weight="400" fill="#1c1916">Compute &amp; Native</text><line x1="652.0" y1="53" x2="678.0" y2="53" stroke="#b8845c" stroke-width="1.35" stroke-linecap="round"/><circle cx="655.5" cy="74.5" r="2.6" fill="#c07f5b"/><text x="665.0" y="78" class="sans" font-size="12.2" font-weight="400" fill="#524a41">SwiftUI &amp; PDFKit</text><circle cx="655.5" cy="97.5" r="2.6" fill="#c07f5b"/><text x="665.0" y="101" class="sans" font-size="12.2" font-weight="400" fill="#524a41">PyTorch</text><circle cx="655.5" cy="120.5" r="2.6" fill="#4f667a"/><text x="665.0" y="124" class="sans" font-size="12.2" font-weight="400" fill="#524a41">Docker</text><circle cx="655.5" cy="143.5" r="2.6" fill="#667380"/><text x="665.0" y="147" class="sans" font-size="12.2" font-weight="400" fill="#524a41">Godot 4</text>
+</svg>

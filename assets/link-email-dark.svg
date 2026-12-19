@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="254" height="32" viewBox="0 0 254 32" fill="none">
+  <defs>
+    <linearGradient id="pill-email-dark" x1="0" y1="0" x2="254" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f141c"/>
+      <stop offset="100%" stop-color="#161c26"/>
+    </linearGradient>
+    <style>
+      .display { font-family: Baskerville, "Iowan Old Style", "Palatino Linotype", Georgia, serif; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace; }
+</style>
+  </defs>
+  <rect x="0.5" y="0.5" width="253" height="31" rx="8" fill="url(#pill-email-dark)" stroke="#262e3b" stroke-width="1"/>
+  <rect x="13.2" y="11.8" width="11.6" height="8.4" rx="1.6" stroke="#d4b48c" stroke-width="1.2"/><path d="M 13.8 12.6 L 19 16.5 L 24.2 12.6" stroke="#d4b48c" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="34" y="20" class="sans" font-size="11.5" font-weight="500" fill="#8c857c">Email</text>
+  <circle cx="72.0" cy="16" r="1.4" fill="#d4b48c"/>
+  <text x="81.0" y="20" class="sans" font-size="11.5" font-weight="500" fill="#f3eee6">muhfatihzamzami@gmail.com</text>
+  
+</svg>

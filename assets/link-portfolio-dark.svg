@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="166" height="32" viewBox="0 0 166 32" fill="none">
+  <defs>
+    <linearGradient id="pill-portfolio-dark" x1="0" y1="0" x2="166" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f141c"/>
+      <stop offset="100%" stop-color="#161c26"/>
+    </linearGradient>
+    <style>
+      .display { font-family: Baskerville, "Iowan Old Style", "Palatino Linotype", Georgia, serif; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace; }
+</style>
+  </defs>
+  <rect x="0.5" y="0.5" width="165" height="31" rx="8" fill="url(#pill-portfolio-dark)" stroke="#262e3b" stroke-width="1"/>
+  <circle cx="19" cy="16" r="5.5" stroke="#d4b48c" stroke-width="1.25"/><ellipse cx="19" cy="16" rx="2.5" ry="5.5" stroke="#d4b48c" stroke-width="1.05"/><line x1="13.8" y1="16" x2="24.2" y2="16" stroke="#d4b48c" stroke-width="1.05"/>
+  <text x="34" y="20" class="sans" font-size="11.5" font-weight="500" fill="#8c857c">Portfolio</text>
+  <circle cx="89.0" cy="16" r="1.4" fill="#d4b48c"/>
+  <text x="98.0" y="20" class="sans" font-size="11.5" font-weight="500" fill="#f3eee6">meweb</text>
+  <path d="M 149 13 L 154 13 L 154 18 M 153.8 13.2 L 148.5 18.5" stroke="#8c857c" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

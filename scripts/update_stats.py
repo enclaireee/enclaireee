@@ -56,27 +56,27 @@ def fetch_data():
 
 def make_activity_svg(theme, contribs, commits, prs, active_repos, lang_counts):
     if theme == "light":
-        bg_a, bg_b = "#f8f6f2", "#eee9e0"
-        border, div = "#e2dbd0", "#dfd7cb"
-        ink, sub, muted = "#1d1a17", "#574f46", "#7a7166"
-        rule, bar_bg = "#c08f69", "#e6dfd5"
-        ridge, ridge_rim, grain_op = "#dfd7cb", "#f5f1eb", "0.022"
+        bg_a, bg_b = "#faf8f4", "#f0ebe2"
+        border, div = "#dfd7ca", "#e3dcd0"
+        ink, sub, muted = "#1c1916", "#524a41", "#6e655a"
+        rule, bar_bg = "#b8845c", "#e6dfd5"
+        ridge, ridge_rim, grain_op = "#dfd7cb", "#f5f1eb", "0.020"
         colors = {
             "TypeScript": "#4f667a",
             "Swift": "#c07f5b",
-            "Python": "#6c806d",
-            "Jupyter Notebook": "#b89c78",
-            "JavaScript": "#cdbf9f",
+            "Python": "#5b735d",
+            "Jupyter Notebook": "#9c805c",
+            "JavaScript": "#8d7e5c",
             "C++": "#8c6d73",
-            "GDScript": "#9ca2a8",
-            "Other": "#b3aba0",
+            "GDScript": "#667380",
+            "Other": "#7c756c",
         }
     else:
-        bg_a, bg_b = "#0d1117", "#151a22"
-        border, div = "#242a34", "#252c36"
-        ink, sub, muted = "#f3eee6", "#b5afa5", "#837f78"
-        rule, bar_bg = "#d0b18c", "#1d232c"
-        ridge, ridge_rim, grain_op = "#1b212b", "#394454", "0.030"
+        bg_a, bg_b = "#0f141c", "#161c26"
+        border, div = "#262e3b", "#232b38"
+        ink, sub, muted = "#f3eee6", "#b6afa4", "#8c857c"
+        rule, bar_bg = "#d4b48c", "#1c2330"
+        ridge, ridge_rim, grain_op = "#1b222e", "#394659", "0.028"
         colors = {
             "TypeScript": "#8ca4bd",
             "Swift": "#d49a76",
@@ -84,8 +84,8 @@ def make_activity_svg(theme, contribs, commits, prs, active_repos, lang_counts):
             "Jupyter Notebook": "#cbb08a",
             "JavaScript": "#a39880",
             "C++": "#b39198",
-            "GDScript": "#64707d",
-            "Other": "#525b66",
+            "GDScript": "#8294a8",
+            "Other": "#757e8a",
         }
 
     W, H = 900, 172
