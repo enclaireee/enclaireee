@@ -70,9 +70,9 @@ Also worth a look: **[FileFormatter](https://github.com/enclaireee/FileFormatter
 ### Activity & Languages
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
-  <img alt="GitHub activity and repository languages" src="./assets/stats-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
+  <img alt="GitHub activity and repository languages" src="./assets/activity-light.svg" width="100%" />
 </picture>
 
 <br /><br />
