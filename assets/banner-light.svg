@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" fill="none">
+  <defs>
+    <clipPath id="clip-light">
+      <rect x="0.5" y="0.5" width="899" height="239" rx="12"/>
+    </clipPath>
+    <linearGradient id="sky-light" x1="0" y1="0" x2="900" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8f6f2"/>
+      <stop offset="100%" stop-color="#eee9e0"/>
+    </linearGradient>
+    <linearGradient id="sun-light" x1="714" y1="48" x2="770" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#da9c72"/>
+      <stop offset="100%" stop-color="#eacdb5"/>
+    </linearGradient>
+    <radialGradient id="halo-light" cx="742" cy="76" r="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d99b72" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#d99b72" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="paper-shadow-light" x="-10%" y="-20%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="-4" stdDeviation="7" flood-color="#3a3128" flood-opacity="0.07"/>
+    </filter>
+    <filter id="grain-light" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" seed="4" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.022"/>
+      </feComponentTransfer>
+    </filter>
+    <style>
+      .display { font-family: Baskerville, "Iowan Old Style", "Palatino Linotype", Georgia, serif; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip-light)">
+    <rect width="900" height="240" fill="url(#sky-light)"/>
+
+    <!-- Whisper-quiet paper-fold contour arcs -->
+    <path d="M 556 -14 C 588 84, 686 124, 912 78" stroke="#6e6357" stroke-width="0.9" opacity="0.11"/>
+    <path d="M 636 -14 C 674 62, 758 96, 912 52" stroke="#6e6357" stroke-width="0.75" opacity="0.11"/>
+
+    <!-- Warm halo + sun / moon disc -->
+    <circle cx="742" cy="76" r="102" fill="url(#halo-light)"/>
+    <circle cx="742" cy="76" r="28" fill="url(#sun-light)"/>
+
+    <!-- Sculptural layered paper ridges -->
+    <g filter="url(#paper-shadow-light)">
+      <path d="M 365 240 C 445 206, 518 164, 588 139 C 655 115, 712 146, 778 112 C 826 87, 866 92, 900 104 L 900 240 Z" fill="#e6dfd5"/>
+      <path d="M 365 240 C 445 206, 518 164, 588 139 C 655 115, 712 146, 778 112 C 826 87, 866 92, 900 104" stroke="#f6f2ec" stroke-width="1" opacity="0.55"/>
+    </g>
+    <g filter="url(#paper-shadow-light)">
+      <path d="M 285 240 C 385 222, 472 198, 562 154 C 636 118, 696 97, 756 128 C 813 158, 856 136, 900 124 L 900 240 Z" fill="#d7cfc2"/>
+      <path d="M 285 240 C 385 222, 472 198, 562 154 C 636 118, 696 97, 756 128 C 813 158, 856 136, 900 124" stroke="#ece6dc" stroke-width="1" opacity="0.5"/>
+    </g>
+    <g filter="url(#paper-shadow-light)">
+      <path d="M 424 240 C 514 218, 588 170, 670 158 C 744 148, 802 184, 856 162 C 876 154, 889 150, 900 149 L 900 240 Z" fill="#c2b8a8"/>
+      <path d="M 424 240 C 514 218, 588 170, 670 158 C 744 148, 802 184, 856 162 C 876 154, 889 150, 900 149" stroke="#dbd3c7" stroke-width="1" opacity="0.45"/>
+    </g>
+    <g filter="url(#paper-shadow-light)">
+      <path d="M 515 240 C 604 226, 688 202, 770 192 C 826 185, 868 190, 900 196 L 900 240 Z" fill="#a39787"/>
+      <path d="M 515 240 C 604 226, 688 202, 770 192 C 826 185, 868 190, 900 196" stroke="#c4b9ab" stroke-width="1" opacity="0.4"/>
+    </g>
+
+    <!-- Ultra-subtle analog rag-paper grain -->
+    <rect width="900" height="240" filter="url(#grain-light)"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="239" rx="12" stroke="#e2dbd0" stroke-width="1"/>
+
+  <text x="58" y="114" class="display" font-size="37" font-weight="400" fill="#1d1a17" letter-spacing="-0.015em">Muhammad Fatih Zamzami</text>
+  <line x1="60" y1="135" x2="96" y2="135" stroke="#c08f69" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="59" y="159" class="sans" font-size="13.5" font-weight="400" fill="#534c43" letter-spacing="0.03em">Electrical Engineering  ·  Systems, Web &amp; macOS</text>
+</svg>
