@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="172" viewBox="0 0 900 172" fill="none">
+  <defs>
+    <clipPath id="card-dark">
+      <rect x="0.5" y="0.5" width="899" height="171" rx="12"/>
+    </clipPath>
+    <clipPath id="bar-dark">
+      <rect x="58" y="120" width="784" height="6" rx="3"/>
+    </clipPath>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="900" y2="172" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#151a22"/>
+    </linearGradient>
+    <filter id="grain-dark" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" seed="7" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="linear" slope="0.030"/>
+      </feComponentTransfer>
+    </filter>
+    <style>
+      .display { font-family: Baskerville, "Iowan Old Style", "Palatino Linotype", Georgia, serif; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-dark)">
+    <rect width="900" height="172" fill="url(#bg-dark)"/>
+
+    <!-- Whisper-soft horizon silhouette echoing the profile banner -->
+    <path d="M 540 172 C 630 144, 710 156, 785 118 C 835 92, 875 100, 900 112 L 900 172 Z" fill="#1b212b" opacity="0.55"/>
+    <path d="M 540 172 C 630 144, 710 156, 785 118 C 835 92, 875 100, 900 112" stroke="#394454" stroke-width="1" opacity="0.35"/>
+
+    <!-- Subtle archival rag-paper grain -->
+    <rect width="900" height="172" filter="url(#grain-dark)"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="171" rx="12" stroke="#242a34" stroke-width="1"/>
+
+  <text x="58.0" y="62" class="display" font-size="33" font-weight="400" fill="#f3eee6" letter-spacing="-0.015em">596</text><text x="58.0" y="81" class="sans" font-size="11.5" font-weight="400" fill="#b5afa5" letter-spacing="0.01em">Contributions · 1Y</text><line x1="230.0" y1="36" x2="230.0" y2="78" stroke="#252c36" stroke-width="1"/><text x="254.0" y="62" class="display" font-size="33" font-weight="400" fill="#f3eee6" letter-spacing="-0.015em">497</text><text x="254.0" y="81" class="sans" font-size="11.5" font-weight="400" fill="#b5afa5" letter-spacing="0.01em">Commits</text><line x1="426.0" y1="36" x2="426.0" y2="78" stroke="#252c36" stroke-width="1"/><text x="450.0" y="62" class="display" font-size="33" font-weight="400" fill="#f3eee6" letter-spacing="-0.015em">79</text><text x="450.0" y="81" class="sans" font-size="11.5" font-weight="400" fill="#b5afa5" letter-spacing="0.01em">Pull requests</text><line x1="622.0" y1="36" x2="622.0" y2="78" stroke="#252c36" stroke-width="1"/><text x="646.0" y="62" class="display" font-size="33" font-weight="400" fill="#f3eee6" letter-spacing="-0.015em">30</text><text x="646.0" y="81" class="sans" font-size="11.5" font-weight="400" fill="#b5afa5" letter-spacing="0.01em">Active repositories</text>
+  <line x1="58" y1="103" x2="842" y2="103" stroke="#252c36" stroke-width="1"/>
+  <line x1="58" y1="103" x2="94" y2="103" stroke="#d0b18c" stroke-width="1.5" stroke-linecap="round"/>
+
+  <g clip-path="url(#bar-dark)">
+    <rect x="58" y="120" width="784" height="6" rx="3" fill="#1d232c"/><rect x="58.00" y="120" width="389.00" height="6" rx="3" fill="#8ca4bd"/><rect x="450.00" y="120" width="75.40" height="6" rx="3" fill="#d49a76"/><rect x="528.40" y="120" width="75.40" height="6" rx="3" fill="#8fa691"/><rect x="606.80" y="120" width="75.40" height="6" rx="3" fill="#cbb08a"/><rect x="685.20" y="120" width="75.40" height="6" rx="3" fill="#a39880"/><rect x="763.60" y="120" width="49.27" height="6" rx="3" fill="#b39198"/><rect x="815.87" y="120" width="26.13" height="6" rx="3" fill="#64707d"/>
+  </g>
+
+  <circle cx="61.5" cy="146" r="3.2" fill="#8ca4bd"/><text x="69.5" y="149.5" class="sans" font-size="11" fill="#b5afa5">TypeScript 50%</text><circle cx="183.10000000000002" cy="146" r="3.2" fill="#d49a76"/><text x="191.10000000000002" y="149.5" class="sans" font-size="11" fill="#b5afa5">Swift 10%</text><circle cx="272.70000000000005" cy="146" r="3.2" fill="#8fa691"/><text x="280.70000000000005" y="149.5" class="sans" font-size="11" fill="#b5afa5">Python 10%</text><circle cx="368.70000000000005" cy="146" r="3.2" fill="#cbb08a"/><text x="376.70000000000005" y="149.5" class="sans" font-size="11" fill="#b5afa5">Jupyter 10%</text><circle cx="471.1" cy="146" r="3.2" fill="#a39880"/><text x="479.1" y="149.5" class="sans" font-size="11" fill="#b5afa5">JavaScript 10%</text><circle cx="592.7" cy="146" r="3.2" fill="#b39198"/><text x="600.7" y="149.5" class="sans" font-size="11" fill="#b5afa5">C++ 7%</text><circle cx="663.1" cy="146" r="3.2" fill="#64707d"/><text x="671.1" y="149.5" class="sans" font-size="11" fill="#b5afa5">GDScript 3%</text>
+  <text x="842" y="149.5" text-anchor="end" class="sans" font-size="10.5" fill="#837f78" letter-spacing="0.02em">by repository</text>
+</svg>
